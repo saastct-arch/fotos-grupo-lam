@@ -1,0 +1,14 @@
+# Lista do aplicativo Fotos Grupo LAM: um serviço por linha. Linhas com # são ignoradas.
+Roçada Manual
+Roçada Mecanizada
+Limpeza de Disp. de Drenagem
+Tapa-Buraco em CBUQ
+Remendo Profundo
+Recomposição de Erosão
+Remoção de Barreira
+Poda de Árvore
+Corte de Árvore
+Cordão de Massa
+Gabião
+Hidrossemeadura
+Pintura de Faixas
