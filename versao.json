@@ -1,7 +1,7 @@
 {
-  "codigo": 5,
-  "versao": "1.4",
-  "arquivo": "Fotos-Grupo-LAM-1.4.apk",
-  "sha256": "c03d8e863856a6fcb58f1419de5e8db37f12157d250feaf51c0416083efd3a0f",
-  "novidades": "Minhas fotos agrupada por Km, serviço e lado (Antes, Durante, Depois), pontos do DNIT na BR-458 e Km exato nas fotos"
+  "codigo": 6,
+  "versao": "1.5",
+  "arquivo": "Fotos-Grupo-LAM-1.5.apk",
+  "sha256": "449fea9e142a6d2c3a99298e0974b8468bd1af2015ad59a5fff45eedefd28a68",
+  "novidades": "Carimbo à esquerda ou à direita, escolhido na revisão da foto"
 }
