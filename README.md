@@ -3,7 +3,7 @@
 Aplicativo Android para registro de fotos de campo com data, hora, coordenada, rodovia e Km.
 
 ## Instalar
-[Baixar a versão 1.3](https://raw.githubusercontent.com/saastct-arch/fotos-grupo-lam/main/Fotos-Grupo-LAM-1.3.apk)
+[Baixar a versão 1.4](https://raw.githubusercontent.com/saastct-arch/fotos-grupo-lam/main/Fotos-Grupo-LAM-1.4.apk)
 
 Abra o arquivo no celular, permita instalar desta fonte e libere a câmera e a localização precisa.
 As próximas versões são avisadas pelo próprio aplicativo.
