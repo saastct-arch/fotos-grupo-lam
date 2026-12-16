@@ -1,7 +1,7 @@
 {
-  "codigo": 7,
-  "versao": "1.6",
-  "arquivo": "Fotos-Grupo-LAM-1.6.apk",
-  "sha256": "5700d06d48a210886e6e7a735820d4856eb1463851a2e5a442b3a004e8c4d787",
-  "novidades": "LMG789, LMG759, MGC259 e ligação Vargem Alegre - Bugre agora aparecem no aplicativo"
+  "codigo": 8,
+  "versao": "1.7",
+  "arquivo": "Fotos-Grupo-LAM-1.7.apk",
+  "sha256": "ecf1364a7574dbdc31dba3dea34b07fbb86325423f9ba2552b3978fbc54c0bf1",
+  "novidades": "Data e hora da foto passam a ser as do aparelho"
 }
